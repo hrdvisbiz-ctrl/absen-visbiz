@@ -268,12 +268,13 @@ className="bg-gray-100"
 <div className="space-y-2">
 <Label htmlFor="foto-input">Foto Kehadiran <span className="text-red-500">*</span></Label>
 <Input
-id="foto-input"
-type="file"
-accept="image/jpeg,image/jpg,image/png"
-onChange={handleFileChange}
-required
-className="border-gray-300 focus:border-[#16A34A] focus:ring-[#16A34A]"
+  id="foto-input"
+  type="file"
+  accept="image/*"
+  capture="environment"
+  onChange={handleFileChange}
+  required
+  className="border-gray-300 focus:border-[#16A34A] focus:ring-[#16A34A]"
 />
 <p className="text-xs text-gray-500">Format: JPG/PNG, Max 5MB</p>
 </div>
